@@ -1,0 +1,9 @@
+My Better Self - APK Build
+
+1. Extract this ZIP. Upload the extracted files (not the parent folder) to a new GitHub repository.
+2. Open the repository > Actions > Build Android APK > Run workflow.
+3. Wait for the green check mark. Open the completed run.
+4. Under Artifacts, download My-Better-Self-APK and extract the downloaded ZIP to get app-debug.apk.
+5. Install the APK on your phone. It is a debug APK for personal testing, not for Play Store publication.
+
+Build not tested here; GitHub downloads the SDK and dependencies during the build.
